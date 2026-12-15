@@ -56,7 +56,7 @@ echo ""
 
 # ---- Failed Login attempts (auth log location varies by distro; usually needs root) ----
 
-echo ">>>> Fialed Login Attempts:"
+echo ">>>> Failed Login Attempts:"
 if [ -r /var/log/auth.log ]; then
 	echo "	$(grep -c 'Failed password' /var/log/auth.log) failed attempts (from /var/log/auth.log)"
 elif [ -r /var/log/secure ]; then
