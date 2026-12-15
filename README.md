@@ -1,6 +1,6 @@
 # Linux Server Stats
 
-A lightweight Bash script that analyzes basic server performance stats on any Linux machine. Run it and get an instant snapshot of system health — CPU, memory, disk, top processes, and a few security and system details — using only tools already built into Linux (no dependencies to install).
+A lightweight Bash script that analyzes basic server performance stats on any Linux machine. Run it and get an instant snapshot of system health — CPU, memory, disk, top processes, and a few security and system details — using only tools already built into Linux (no dependencies to install). https://roadmap.sh/projects/server-stats
 
 ## Features
 
